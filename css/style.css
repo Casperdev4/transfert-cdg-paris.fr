@@ -749,3 +749,18 @@ body { background: #ffffff; color: #222222; }
 .compare td:first-child { color: #333333; font-weight: 500; }
 .compare td { color: #4a4a4a; }
 .compare td.is-current { background: #f0f0f3; color: #111111; font-weight: 600; }
+
+/* Réservation sur art-du-transfert.fr */
+.booking__panel h3 { font-size: 1.6rem; color: #111111; margin-bottom: 12px; }
+.booking__panel > p { color: #3f3f3f; margin-bottom: 20px; }
+.booking__list { margin-bottom: 26px; }
+.booking__list li { position: relative; padding: 9px 0 9px 28px; color: #2e2e2e; border-bottom: 1px solid #d8d8de; }
+.booking__list li:last-child { border-bottom: none; }
+.booking__list li::before { content: "\2713"; position: absolute; left: 2px; color: #111111; }
+.booking__panel .btn + .btn { margin-top: 12px; }
+.hero-form__prix { margin-bottom: 24px; }
+.hero-form__prix li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14); color: #d8d8d8; }
+.hero-form__prix li:last-child { border-bottom: none; }
+.hero-form__prix strong { color: #ffffff; font-weight: 500; white-space: nowrap; }
+.hero-form .btn--full, .booking__panel .btn--full { display: flex; justify-content: center; text-align: center; }
+.hero-form__note { margin-top: 14px; font-size: 0.86rem; text-align: center; color: #d8d8d8; }
