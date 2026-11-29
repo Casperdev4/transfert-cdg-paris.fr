@@ -138,7 +138,7 @@ h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 600; line-height: 
   background:
     linear-gradient(90deg, rgba(11,11,13,0.88) 0%, rgba(11,11,13,0.6) 45%, rgba(11,11,13,0.25) 100%),
     linear-gradient(180deg, rgba(11,11,13,0.3) 0%, transparent 40%, rgba(11,11,13,0.85) 100%),
-    url("../chauffeur_prive_paris.webp") center 40% / cover no-repeat;
+    url("../chauffeur_prive_paris.webp") 72% 60% / cover no-repeat;
 }
 .hero__overlay {
   position: absolute; right: -10%; top: 50%; transform: translateY(-50%);
@@ -764,3 +764,10 @@ body { background: #ffffff; color: #222222; }
 .hero-form__prix strong { color: #ffffff; font-weight: 500; white-space: nowrap; }
 .hero-form .btn--full, .booking__panel .btn--full { display: flex; justify-content: center; text-align: center; }
 .hero-form__note { margin-top: 14px; font-size: 0.86rem; text-align: center; color: #d8d8d8; }
+@media (max-width: 900px) {
+  .hero::before {
+    background:
+      linear-gradient(180deg, rgba(11,11,13,0.66) 0%, rgba(11,11,13,0.6) 60%, rgba(11,11,13,0.9) 100%),
+      url("../chauffeur_prive_paris.webp") 76% 60% / cover no-repeat;
+  }
+}
