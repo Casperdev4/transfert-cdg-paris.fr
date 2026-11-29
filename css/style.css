@@ -91,9 +91,9 @@ h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 600; line-height: 
 }
 .header__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .logo { display: flex; align-items: center; gap: 12px; }
-.logo__img { height: 52px; width: auto; display: block; transition: opacity var(--transition); }
+.logo__img { height: 38px; width: auto; display: block; transition: opacity var(--transition); }
 .logo:hover .logo__img { opacity: 0.85; }
-.header.scrolled .logo__img { height: 44px; }
+.header.scrolled .logo__img { height: 32px; }
 .logo--footer .logo__img { height: 58px; margin-bottom: 20px; }
 .nav__list { display: flex; gap: 34px; }
 .nav__link {
