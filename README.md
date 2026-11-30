@@ -29,5 +29,5 @@ Réservations et devis : renvoi vers https://art-du-transfert.fr/contact.html
 ## Contact
 
 - 📞 07 66 53 92 54
-- ✉️ willyg.vtc@gmail.com
+- ✉️ artdutransfert@gmail.com
 - SIRET : 928 714 062 00017
